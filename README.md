@@ -1,50 +1,24 @@
-# Welcome to your Expo app 👋
+# 1. Projeto: App de Gestão de OS para Oficina Mecânica (React Native)
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Este repositório contém o código-fonte (scaffolding) do projeto de extensão da disciplina de React Native.
 
-## Get started
+## 2. O Problema (Situação-Problema)
 
-1. Install dependencies
+A oficina opera com um fluxo de trabalho puramente reativo, sem um processo formalizado de triagem ou ordem de serviço (OS). Isso resulta em interrupções constantes, desorganização da fila de atendimento e dificuldade de precificação de micro-serviços.
 
-   ```bash
-   npm install
-   ```
+## 3. A Solução (Objetivo)
 
-2. Start the app
+Desenvolver um aplicativo móvel (MVP) para "Gestão de Ordem de Serviço (OS) e Fila de Atendimento". O app deve permitir o registro de 100% das demandas (incluindo as "rápidas") e apresentar uma fila de triagem visual (Kanban) para organizar o fluxo de trabalho.
 
-   ```bash
-   npx expo start
-   ```
+## 4. Tecnologias Utilizadas (Metodologia)
 
-In the output, you'll find options to open the app in a
+* **Frontend:** React Native (com Expo)
+* **Backend (BaaS):** Firebase (Firestore e Authentication)
+* **Design/Prototipagem:** Figma
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## 5. Status do Projeto
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+* [X] Ação 1: Levantamento de Requisitos
+* [ ] Ação 2: Prototipagem (Figma)
+* [ ] Ação 3: Desenvolvimento (Scaffolding inicial concluído)
+* [ ] Ação 4: Testes
