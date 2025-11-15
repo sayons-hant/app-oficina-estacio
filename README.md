@@ -19,6 +19,6 @@ Desenvolver um aplicativo móvel (MVP) para "Gestão de Ordem de Serviço (OS) e
 ## 5. Status do Projeto
 
 * [X] Ação 1: Levantamento de Requisitos
-* [ ] Ação 2: Prototipagem (Figma)
+* [X] Ação 2: Prototipagem (Figma)
 * [ ] Ação 3: Desenvolvimento (Scaffolding inicial concluído)
 * [ ] Ação 4: Testes
